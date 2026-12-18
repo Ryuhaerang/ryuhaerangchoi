@@ -94,7 +94,7 @@ main { min-width: 0; }
 .publication:last-child { margin-bottom: 0; }
 .publication-thumbnail { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 14px; padding: 8px; overflow: hidden; border: 1px solid #c7d4cb; border-radius: 4px; background: #fff; }
 .publication-thumbnail img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; object-position: center; }
-.publication-thumbnail:hover { border-color: var(--accent); }
+a.publication-thumbnail:hover { border-color: var(--accent); }
 @container (min-width: 540px) {
   .publication-with-image { display: grid; grid-template-columns: 200px minmax(0, 1fr); column-gap: 22px; align-items: start; }
   .publication-thumbnail { width: 100%; margin-bottom: 0; }

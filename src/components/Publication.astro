@@ -4,6 +4,8 @@ import Icon from './Icon.astro';
 interface Props { publication: Publication; }
 const { publication } = Astro.props;
 const thumbnail = publication.category === 'conference-journal' ? publication.thumbnail : undefined;
+const thumbnailUrl = publication.links?.find(link => link.label === 'Project')?.url ?? publication.url;
+const Thumbnail = thumbnailUrl ? 'a' : 'div';
 const authors = (publication.authors ?? '').split(/(, and |, | and )/).map(text => {
   const name = text.replace(/\*+$/, '');
   return { text, name, marker: text.slice(name.length), url: authorWebsites[name] };
@@ -13,9 +15,9 @@ const citationYear = publication.category === 'preprint' && publication.venue ==
 const citation = [publication.venue, citationYear].filter(value => value !== undefined && value !== '').join(' ');
 ---
 <article class:list={['publication', { 'publication-with-image': thumbnail }]} aria-labelledby={publication.id}>
-  {thumbnail && <a class="publication-thumbnail" href={publication.links?.find(link => link.label === 'Project')?.url ?? publication.url} aria-label={`Learn more about ${publication.title}`}>
+  {thumbnail && <Thumbnail class="publication-thumbnail" href={thumbnailUrl} aria-label={thumbnailUrl ? `Learn more about ${publication.title}` : undefined}>
     <img src={`${base}${thumbnail.src}`} alt={thumbnail.alt} width={thumbnail.width} height={thumbnail.height} loading="lazy" decoding="async" />
-  </a>}
+  </Thumbnail>}
   <div class="publication-body">
     {publication.award && <p class="award"><Icon name="trophy" /><span>{publication.award}</span></p>}
     <h4 id={publication.id}>{publication.url ? <a href={publication.url}>{publication.title}</a> : publication.title}</h4>

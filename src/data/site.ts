@@ -101,6 +101,16 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    id: 'multimodal-eating-disorder-dataset',
+    thumbnail: { src: '/images/publications/edsense.png', alt: 'EDSense smartphone and smartwatch interfaces for recording and syncing episode reports', width: 1579, height: 901 },
+    category: 'conference-journal',
+    title: 'EDSense: A Multimodal Dataset for Eating Disorder Symptom Detection and Prediction in Everyday Life',
+    authors: 'Ryuhaerang Choi*, Seohyeon Yoo*, Taeckyung Lee, Uichin Lee, and Sung-Ju Lee',
+    venue: 'ACM CHI',
+    year: 2027,
+    status: 'To Appear',
+  },
+  {
     id: 'recovery-is-relational',
     thumbnail: { src: '/images/publications/recovery-is-relational.png', alt: 'Study overview showing design sessions and an in-situ diary study', width: 1877, height: 729 },
     category: 'conference-journal',
@@ -245,7 +255,6 @@ export const publications: Publication[] = [
     venue: 'arXiv',
     year: 2025,
     url: 'https://arxiv.org/abs/2509.15289',
-    status: 'Under review',
   },
   {
     id: 'impact-ambivalence',
@@ -256,14 +265,6 @@ export const publications: Publication[] = [
     venue: 'arXiv',
     year: 2023,
     url: 'https://arxiv.org/abs/2311.05920',
-    status: 'Under review',
-  },
-  {
-    id: 'multimodal-eating-disorder-dataset',
-    category: 'preprint',
-    title: 'Topic: A Multimodal Dataset for Eating Disorder Symptom Detection and Prediction',
-    authors: 'Ryuhaerang Choi*, Seohyeon Yoo*, Taeckyung Lee, Uichin Lee, and Sung-Ju Lee',
-    status: 'Under review',
   },
 ];
 
