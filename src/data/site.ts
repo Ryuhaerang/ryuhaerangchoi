@@ -205,8 +205,7 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Seohyeon Yoo, and Sung-Ju Lee',
     venue: 'ACM UbiComp Poster',
     year: 2026,
-    url: 'https://drive.google.com/file/d/1TeyOKtxLOSxhOn-FgP9GDzegdwVH7Clt/view?usp=sharing',
-    status: 'To appear',
+    url: 'https://doi.org/10.1145/3798063.3837156',
     links: [
       { label: 'Poster', url: '/resource/posters/choi2026call-poster.pdf' },
     ],
