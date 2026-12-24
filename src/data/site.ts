@@ -123,7 +123,7 @@ export const publications: Publication[] = [
     links: [
       { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CHI26_RecoveryIsRelational.pdf' },
       { label: 'Project', url: 'https://miil.kaist.ac.kr/projects/recoveryisrelational/' },
-      { label: 'Video', url: 'https://youtu.be/g2ne5c42UQI' },
+      { label: 'Presentation', url: 'https://youtu.be/g2ne5c42UQI' },
     ],
   },
   {
@@ -139,7 +139,7 @@ export const publications: Publication[] = [
     links: [
       { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CHI25_PrivateYetSocial.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/chatbot4ed/' },
-      { label: 'Video', url: 'https://youtu.be/eUKD5Sb6ytc' },
+      { label: 'Presentation', url: 'https://youtu.be/eUKD5Sb6ytc' },
     ],
   },
   {
@@ -154,7 +154,7 @@ export const publications: Publication[] = [
     links: [
       { label: 'Paper', url: 'https://arxiv.org/pdf/2410.23008' },
       { label: 'Code', url: 'https://github.com/nokia-bell-labs/audio-class-discovery' },
-      { label: 'Video', url: 'https://drive.google.com/file/d/1e5P373nTUTKnss4yQZeHSo7yhPVMFTqO/view?usp=share_link' },
+      { label: 'Presentation', url: 'https://drive.google.com/file/d/1e5P373nTUTKnss4yQZeHSo7yhPVMFTqO/view?usp=share_link' },
     ],
   },
   {
@@ -171,7 +171,7 @@ export const publications: Publication[] = [
       { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CHI24_FoodCensor.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/foodcensor/' },
       { label: 'Code', url: 'https://github.com/Ryuhaerang/FoodCensor' },
-      { label: 'Video', url: 'https://youtu.be/2FYkHdRfV-0' },
+      { label: 'Presentation', url: 'https://youtu.be/2FYkHdRfV-0' },
     ],
   },
   {
@@ -186,7 +186,7 @@ export const publications: Publication[] = [
     links: [
       { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CSCW22_StressTrendmeter.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/stresstrendmeter/' },
-      { label: 'Video', url: 'https://youtu.be/u_lSLpPVbFg' },
+      { label: 'Presentation', url: 'https://youtu.be/u_lSLpPVbFg' },
     ],
   },
   {
