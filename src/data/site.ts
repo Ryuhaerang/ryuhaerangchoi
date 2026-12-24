@@ -91,13 +91,14 @@ export type Publication = {
   authors?: string;
   venue?: string;
   year?: number;
-  url?: string;
-  urlLabel?: string;
+  titleUrl?: string;
   award?: string;
   status?: string;
   links?: { label: string; url: string }[];
   thumbnail?: { src: string; alt: string; width?: number; height?: number };
 };
+
+const dmlrPosterUrl = 'https://drive.google.com/file/d/17iq_qG2wQQ954OkJL3FFBXJ5gkXKp0rW/view?usp=sharing';
 
 export const publications: Publication[] = [
   {
@@ -118,8 +119,9 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Seohyeon Yoo, Xuhai “Orson” Xu, and Sung-Ju Lee',
     venue: 'ACM CHI',
     year: 2026,
-    url: 'https://dl.acm.org/doi/10.1145/3772318.3791262',
+    titleUrl: 'https://doi.org/10.1145/3772318.3791262',
     links: [
+      { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CHI26_RecoveryIsRelational.pdf' },
       { label: 'Project', url: 'https://miil.kaist.ac.kr/projects/recoveryisrelational/' },
       { label: 'Video', url: 'https://youtu.be/g2ne5c42UQI' },
     ],
@@ -132,9 +134,10 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Taehan Kim, Subin Park, Jennifer G. Kim, and Sung-Ju Lee',
     venue: 'ACM CHI',
     year: 2025,
-    url: 'https://dl.acm.org/doi/full/10.1145/3706598.3713485',
+    titleUrl: 'https://doi.org/10.1145/3706598.3713485',
     award: 'Best Paper Honorable Mention Award (Top 5%)',
     links: [
+      { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CHI25_PrivateYetSocial.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/chatbot4ed/' },
       { label: 'Video', url: 'https://youtu.be/eUKD5Sb6ytc' },
     ],
@@ -147,8 +150,9 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Soumyajit Chatterjee, Dimitris Spathis, Sung-Ju Lee, Fahim Kawsar, and Mohammad Malekzadeh',
     venue: 'IEEE ICASSP',
     year: 2025,
-    url: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10890645',
+    titleUrl: 'https://doi.org/10.1109/ICASSP49660.2025.10890645',
     links: [
+      { label: 'Paper', url: 'https://arxiv.org/pdf/2410.23008' },
       { label: 'Code', url: 'https://github.com/nokia-bell-labs/audio-class-discovery' },
       { label: 'Video', url: 'https://drive.google.com/file/d/1e5P373nTUTKnss4yQZeHSo7yhPVMFTqO/view?usp=share_link' },
     ],
@@ -161,9 +165,10 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Subin Park, Sujin Han, and Sung-Ju Lee',
     venue: 'ACM CHI',
     year: 2024,
-    url: 'https://dl.acm.org/doi/abs/10.1145/3613904.3641984',
+    titleUrl: 'https://doi.org/10.1145/3613904.3641984',
     award: 'Best Paper Honorable Mention Award (Top 5%)',
     links: [
+      { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CHI24_FoodCensor.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/foodcensor/' },
       { label: 'Code', url: 'https://github.com/Ryuhaerang/FoodCensor' },
       { label: 'Video', url: 'https://youtu.be/2FYkHdRfV-0' },
@@ -177,8 +182,9 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Chanwoo Yun, Hyunsung Cho, Hwajung Hong, Uichin Lee, and Sung-Ju Lee',
     venue: 'ACM CSCW',
     year: 2022,
-    url: 'https://dl.acm.org/doi/abs/10.1145/3555612',
+    titleUrl: 'https://doi.org/10.1145/3555612',
     links: [
+      { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/CSCW22_StressTrendmeter.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/stresstrendmeter/' },
       { label: 'Video', url: 'https://youtu.be/u_lSLpPVbFg' },
     ],
@@ -191,8 +197,9 @@ export const publications: Publication[] = [
     authors: 'Taesik Gong, Yeonsu Kim, Ryuhaerang Choi, Jinwoo Shin, and Sung-Ju Lee',
     venue: 'IEEE TMC',
     year: 2022,
-    url: 'https://ieeexplore.ieee.org/abstract/document/9361223',
+    titleUrl: 'https://doi.org/10.1109/TMC.2021.3061130',
     links: [
+      { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/TMC21_Adapting.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/metasense/' },
       { label: 'Code', url: 'https://github.com/TaesikGong/MetaSense_public' },
     ],
@@ -205,8 +212,9 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Seohyeon Yoo, and Sung-Ju Lee',
     venue: 'ACM UbiComp Poster',
     year: 2026,
-    url: 'https://doi.org/10.1145/3798063.3837156',
+    titleUrl: 'https://doi.org/10.1145/3798063.3837156',
     links: [
+      { label: 'Paper', url: '/resource/papers/choi2026call.pdf' },
       { label: 'Poster', url: '/resource/posters/choi2026call-poster.pdf' },
     ],
   },
@@ -218,7 +226,10 @@ export const publications: Publication[] = [
     authors: 'Taeckyung Lee, Juseung Lee, Ryuhaerang Choi, Seungjoo Lee, Hyeongheon Cha, Hyungjun Yoon, Song Min Kim, Sangwook Bak, and Sung-Ju Lee',
     venue: 'ACM MobiSys · EnvSys Workshop',
     year: 2025,
-    url: 'https://dl.acm.org/doi/10.1145/3742460.3742982',
+    titleUrl: 'https://doi.org/10.1145/3742460.3742982',
+    links: [
+      { label: 'Paper', url: 'https://miil.kaist.ac.kr/pdf/EnvSys25_CrashSniffer.pdf' },
+    ],
   },
   {
     id: 'pushing-the-decision-boundaries',
@@ -228,8 +239,10 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Soumyajit Chatterjee, Dimitris Spathis, Sung-Ju Lee, Fahim Kawsar, and Mohammad Malekzadeh',
     venue: 'ICML · DMLR Workshop',
     year: 2024,
-    url: 'https://drive.google.com/file/d/17iq_qG2wQQ954OkJL3FFBXJ5gkXKp0rW/view?usp=sharing',
-    urlLabel: 'Poster',
+    titleUrl: dmlrPosterUrl,
+    links: [
+      { label: 'Poster', url: dmlrPosterUrl },
+    ],
   },
   {
     id: 'facilitating-instant-interactions',
@@ -239,10 +252,10 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Chanwoo Yun, Hyunsung Cho, Hwajung Hong, Uichin Lee, and Sung-Ju Lee',
     venue: 'ACM MobiSys Demo',
     year: 2022,
-    url: 'https://dl.acm.org/doi/abs/10.1145/3498361.3538672',
+    titleUrl: 'https://doi.org/10.1145/3498361.3538672',
     links: [
+      { label: 'Paper', url: 'https://ic.kaist.ac.kr/publications/papers/choi2022facilitating.pdf' },
       { label: 'Project', url: 'https://nmsl.kaist.ac.kr/projects/stresstrendmeter/' },
-      { label: 'PDF', url: 'https://ic.kaist.ac.kr/publications/papers/choi2022facilitating.pdf' },
     ],
   },
   {
@@ -253,7 +266,10 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Taehan Kim*, Subin Park*, Seohyeon Yoo, Jennifer G. Kim, and Sung-Ju Lee',
     venue: 'arXiv',
     year: 2025,
-    url: 'https://arxiv.org/abs/2509.15289',
+    titleUrl: 'https://arxiv.org/abs/2509.15289',
+    links: [
+      { label: 'Paper', url: 'https://arxiv.org/pdf/2509.15289' },
+    ],
   },
   {
     id: 'impact-ambivalence',
@@ -263,7 +279,10 @@ export const publications: Publication[] = [
     authors: 'Ryuhaerang Choi, Subin Park, Sujin Han, Jennifer G. Kim, and Sung-Ju Lee',
     venue: 'arXiv',
     year: 2023,
-    url: 'https://arxiv.org/abs/2311.05920',
+    titleUrl: 'https://arxiv.org/abs/2311.05920',
+    links: [
+      { label: 'Paper', url: 'https://arxiv.org/pdf/2311.05920' },
+    ],
   },
 ];
 
